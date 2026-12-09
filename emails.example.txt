@@ -1,0 +1,3 @@
+# One person per line: email, first name   (lines starting with # are ignored)
+alice@example.com, Alice
+bob@example.com, Bob

@@ -1,0 +1,13 @@
+# Secrets
+config.json
+
+# Personal data: recipients, message, resumes, history
+emails.txt
+message.txt
+attachments/*
+!attachments/.gitkeep
+previous/
+.last_batch
+
+.DS_Store
+__pycache__/

@@ -1,0 +1,9 @@
+Subject: Your subject here
+From-Name: Your Name
+
+Hi {name},
+
+Your message here.
+
+Best regards,
+Your Name
